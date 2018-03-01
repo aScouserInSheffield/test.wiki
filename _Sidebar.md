@@ -1,1 +1,3 @@
-side
+# Burstcoin
+
+## Other stuff
